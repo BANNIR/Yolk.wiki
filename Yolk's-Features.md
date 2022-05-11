@@ -4,7 +4,7 @@ Yolk offers plenty of features that can be used by either the sellers, or the us
 
 We will introduce you to 20 of those features, explaining how they work, how they are meant to be used and what is their goal.
 
-Those are 20 of the features Yolk offers. You can explore every one of these individuals features in their respective pages, located on the page section at your right ->
+Those are 20 of the features Yolk offers. You can explore every one of these individuals features in their respective pages, located on the pages section at your right ->
 
 The 20 features:
 
