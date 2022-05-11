@@ -16,7 +16,7 @@ How does it work?
 
 ![Untitled3](https://user-images.githubusercontent.com/74209120/167763434-f252206c-522f-438f-ae60-aef704fad909.png)
 
-![Untitled](https://user-images.githubusercontent.com/74209120/167763327-360559b0-8065-4d32-b560-93d810b6329b.png)
+![Untitled](https://user-images.githubusercontent.com/74209120/167764124-15565b9c-ef24-4e56-a0f0-053a81c0ba74.png)
 
 - I can see all the requests and can reply to them
 
