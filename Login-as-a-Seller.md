@@ -1,6 +1,6 @@
 # Want to access all of Yolk's features as a seller?
 
-After you have registered as a seller to Yolk (see https://github.com/BANNIR/Yolk/wiki/Register-as-a-Seller), it is now time to explore all of Yolk's features reserved for you, and maybe even sell your first product! This is only possible if you log in your account, since seller who do not have an account can not simply use Yolk's features.
+After you have registered as a seller to Yolk (see https://github.com/BANNIR/Yolk/wiki/Register-as-a-Seller), it is now time to explore all of Yolk's features reserved for you, and maybe even sell your first product! This is only possible if you log in your account, since a seller who do not have an account can not simply use Yolk's features.
 
 How does it work?
 
