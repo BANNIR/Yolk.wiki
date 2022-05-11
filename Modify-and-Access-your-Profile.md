@@ -1,4 +1,4 @@
-# Need to modify your profile information?
+# Need to modify or access your profile information?
 
 Yolk allows you to modify the required information related to your profile at all times. You can modify diverse information, such as your name, or your address! If you ever need to change your profile information, Yolk has you covered!
 
