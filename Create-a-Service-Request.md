@@ -4,8 +4,11 @@ Have any questions towards the seller regarding any product you bought? Yolk all
 
 How does it work?
 - Given that I have created a user account
+
 - And I have bought a product
+
 - I can visit my "Order History" page
+
 - And I can press on the "Service" button to demand a service request
 
 ![Untitled](https://user-images.githubusercontent.com/74209120/167744226-e214d0f4-23e3-40a1-886c-8c420fdb3fa9.png)
