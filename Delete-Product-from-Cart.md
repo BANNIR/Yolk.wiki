@@ -10,7 +10,7 @@ How does it work?
 
 - And I see the product that I desire to delete
 
-- Then I click on the "Delete" button, and the product is no longer there!
+- Then I click on the "Remove" button, and the product is no longer there!
 
 ![Untitled](https://user-images.githubusercontent.com/74209120/167744597-5b137c99-cf96-4bfe-8a23-dc8f95794940.png)
 
